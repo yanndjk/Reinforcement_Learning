@@ -1,0 +1,6 @@
+# Versions are those installed in the project's virtual environment (Python 3.12.6).
+gymnasium==0.29.0
+numpy==2.4.3
+torch==2.10.0
+matplotlib==3.10.8
+pygame==2.6.1  # optional, only needed for --render

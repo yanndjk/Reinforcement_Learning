@@ -1,0 +1,8 @@
+# Versions are those installed in the project's virtual environment (Python 3.12.6).
+gymnasium==0.29.0
+numpy==2.4.3
+matplotlib==3.10.8
+tqdm==4.67.3
+jupyter
+# Text Flappy Bird environment (installed version: 0.1.1)
+text_flappy_bird_gym @ git+https://gitlab-research.centralesupelec.fr/stergios.christodoulidis/text-flappy-bird-gym.git
